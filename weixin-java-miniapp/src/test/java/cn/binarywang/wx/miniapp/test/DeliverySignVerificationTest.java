@@ -4,7 +4,6 @@ import cn.binarywang.wx.miniapp.bean.delivery.AddOrderRequest;
 import cn.binarywang.wx.miniapp.bean.delivery.AbnormalConfirmRequest;
 import cn.binarywang.wx.miniapp.bean.delivery.CancelOrderRequest;
 import cn.binarywang.wx.miniapp.bean.delivery.GetOrderRequest;
-import com.google.gson.Gson;
 import com.google.gson.JsonObject;
 import me.chanjar.weixin.common.util.json.WxGsonBuilder;
 import org.apache.commons.codec.digest.DigestUtils;
